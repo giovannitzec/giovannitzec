@@ -3,7 +3,7 @@
 
 ### Computer Science Engineer | Technology Educator | IT Professional
 
-**Software Development · Data Analytics · Business Intelligence · Artificial Intelligence**
+**Software Development · Data Analytics · Business Intelligence · Artificial Intelligence***
 
 📍 Northwest Arkansas, United States
 
